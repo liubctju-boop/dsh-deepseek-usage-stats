@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DeepSeek usage stats",
+    "description": "Shows the connected DeepSeek account's spend today, 30-day usage, and balance below the message composer. Open it for daily spend, model breakdown, and cache hit rate; refreshes every 60 seconds."
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "name": "dsh-deepseek-usage-stats",
+  "version": "1.0.0",
+  "description": "Shows DeepSeek balance, daily spend, token usage, and model breakdown in the DSH composer dock.",
+  "license": "MIT",
+  "author": "liubctju-boop",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "deepseek",
+    "usage",
+    "balance",
+    "spend"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/liubctju-boop/dsh-deepseek-usage-stats.git"
+  },
+  "homepage": "https://github.com/liubctju-boop/dsh-deepseek-usage-stats#readme",
+  "bugs": {
+    "url": "https://github.com/liubctju-boop/dsh-deepseek-usage-stats/issues"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "deepseek-usage.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.5"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}
